@@ -1,0 +1,117 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: whitesmoke;
+    padding: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    color: midnightblue;
+    margin-bottom: 30px;
+    font-size: 2.5rem;
+}
+
+h2, h3 {
+    color: midnightblue;
+    margin-bottom: 20px;
+}
+
+form {
+    background: white;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+input {
+    display: block;
+    width: 100%;
+    padding: 12px 15px;
+    margin: 10px 0;
+    border: 2px solid gainsboro;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    border-color: slateblue;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(106, 90, 205, 0.2);
+}
+
+button {
+    background: slateblue;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    width: 100%;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: darkslateblue;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(72, 61, 139, 0.3);
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background: linear-gradient(to right, transparent, gainsboro, transparent);
+    margin: 30px 0;
+}
+
+#search-input {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 20px 0;
+    border: 2px solid gainsboro;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+#movie-list {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.movie-item {
+    padding: 15px;
+    margin: 10px 0;
+    border-left: 4px solid slateblue;
+    background: lavender;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.movie-item:hover {
+    transform: translateX(5px);
+    background: ghostwhite;
+}
+
+.movie-title {
+    font-weight: 600;
+    color: midnightblue;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.movie-genre, .movie-year {
+    color: darkslategray;
+    font-size: 14px;
+    display: inline-block;
+    margin-right: 15px;
+}
+
